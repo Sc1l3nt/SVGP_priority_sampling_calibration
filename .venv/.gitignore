@@ -16,3 +16,6 @@ data/
 
 # VS Code
 .vscode/
+
+# JupyteNoteBook
+.ipynb
